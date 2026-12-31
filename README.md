@@ -76,6 +76,21 @@ PyLingual supports Python 3.6 and newer. The recovered code may differ from the 
 
 PyInstaller 6.22.3 was tested with a Linux build on Python 3.12. Windows builds and terminals have been tested on Python 3.15
 
+## Donate Us:
+
+- **BTC**
+```
+16ST2814NjGmP6sbQDa6eiVeStwT72t1LV
+```
+- **LTC**
+```
+LYM2Na9xDYEtHAb4Ej3UVEj46PggtgTCJ6
+```
+- **USDT TRX TRON(TRC20)**
+```
+TECJGxh4xydzT4PfsQVtbsSTQEjybLmSVw
+```
+
 ## Responsible Use
 
 Use this tool only on software you own or have permission to analyse, for example to recover lost source code or to study a suspicious file. Never run an unknown executable to inspect it; extraction does not require running it.
