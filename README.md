@@ -76,7 +76,8 @@ PyLingual supports Python 3.6 and newer. The recovered code may differ from the 
 
 PyInstaller 6.22.3 was tested with a Linux build on Python 3.12. Windows builds and terminals have been tested on Python 3.15
 
-## Donate Us:
+## Want To Donate Us? 
+**Donate Us at:**
 
 - **BTC**
 ```
