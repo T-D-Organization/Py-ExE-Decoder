@@ -6,6 +6,8 @@ Made By **T-D-ORGANIZATION**
 
 PY-EXE-DECODER unpacks a PyInstaller-built program and recovers the compiled Python files (`.pyc`) inside it, with their headers repaired so that decompilers can read them.
 
+<a href="https://discord.gg/uakr5NWqhR"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=Discord&logoColor=white"></a>
+
 ## Features
 
 - Supports PyInstaller 2.0 to 6.22.3
